@@ -4,7 +4,7 @@
 #
 
 CC=pcc
-CFLAGS= -lm
+CFLAGS= -lm -Wp,-T
 LDFLAGS=
 LOG=c99.log
 

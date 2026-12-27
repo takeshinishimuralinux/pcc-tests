@@ -4,7 +4,7 @@
 #
 
 CC=pcc
-CFLAGS= 
+CFLAGS= -Wp,-T
 LDFLAGS=
 LOG=misc.log
 MAKE=make
